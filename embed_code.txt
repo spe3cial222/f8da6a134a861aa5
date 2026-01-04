@@ -1,0 +1,12 @@
+Video URL:
+https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/f8da6a134a861aa5/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/f8da6a134a861aa5/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/zTp4qJTK/Toonworld4all-My-Love-Story-with-Yamada-kun-at-Lv999-S01-E06-1080p-x265-10bit-WEB-DL-Multi-Audio-MS.jpg
+
+Subtitles:
+  - eng (Signs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/44d08904d3746470_eng_0.ass
+  - eng (English Subs - Dialogue): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/bfde0c04faa975a0_eng_1.ass

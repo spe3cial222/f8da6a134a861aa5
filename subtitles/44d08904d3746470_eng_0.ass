@@ -1,0 +1,113 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,0
+Style: Title,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0030,0050,0
+Style: Next Title,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0020,0040,0120,0
+Style: RightSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0300,0020,0080,0
+Style: LeftSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0120,0400,0040,0
+Style: EpNum,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0430,0020,0260,0
+Style: LowerLeft,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0400,0020,0
+Style: LowerRight,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0400,0020,0020,0
+Style: DefaultRaise,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0060,0
+Style: DefaultLower,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:23.49,0:02:30.25,Default,,0000,0000,0000,,{\an8}HAUGHTY
+Dialogue: 0,0:02:30.25,0:02:35.63,Default,,0000,0000,0000,,{\an7\pos(169,12)}HAUGHTY
+Dialogue: 0,0:02:33.25,0:02:35.63,Default,,0000,0000,0000,,{\an8\pos(393,21)}YOU KNOW,\NTHAT GIRL...
+Dialogue: 0,0:02:33.25,0:02:35.63,Default,,0000,0000,0000,,{\an9}SHE'S HARD TO\NTALK TO, HUH?
+Dialogue: 0,0:02:37.63,0:02:40.76,Default,,0000,0000,0000,,{\an8}YOU'RE SO CHEEKY
+Dialogue: 0,0:02:37.63,0:02:40.76,Default,,0000,0000,0000,,{\an6}CAN THOSE RIBBONS\NBE ANY BIGGER?
+Dialogue: 0,0:02:40.76,0:02:42.60,Default,,0000,0000,0000,,{\an9}I got bullied.
+Dialogue: 0,0:02:41.39,0:02:41.72,Default,,0000,0000,0000,,{\an4}Scary.
+Dialogue: 0,0:02:41.72,0:02:41.89,Default,,0000,0000,0000,,{\an4}Scary.\NLet's just be shut-ins.
+Dialogue: 0,0:02:41.89,0:02:43.18,Default,,0000,0000,0000,,{\an4}Scary.\NLet's just be shut-ins.\NPoor Runa.
+Dialogue: 0,0:03:25.18,0:03:29.02,Default,,0000,0000,0000,,{\an8}I DON'T KNOW...\NTHERE'S SOMETHING\NOFF ABOUT HER...
+Dialogue: 0,0:04:02.72,0:04:06.47,Default,,0000,0000,0000,,{\an9}The girls are doing\Nthis weird dance\Nin the classroom.
+Dialogue: 0,0:04:04.22,0:04:04.68,Default,,0000,0000,0000,,{\an4}Looks fun!
+Dialogue: 0,0:04:04.68,0:04:04.89,Default,,0000,0000,0000,,{\an4}Looks fun!\NHey, I bet you're watching it alone\Nbecause you're socially challenged.
+Dialogue: 0,0:04:04.89,0:04:06.18,Default,,0000,0000,0000,,{\an4}Looks fun!\NHey, I bet you're watching it alone\Nbecause you're socially challenged.\NJust say, "Can I join you?"\Nand go play with them.
+Dialogue: 0,0:04:06.18,0:04:06.85,Default,,0000,0000,0000,,{\an4}Looks fun!\NHey, I bet you're watching it alone\Nbecause you're socially challenged.\NJust say, "Can I join you?"\Nand go play with them.\NThese happy characters scare me.
+Dialogue: 0,0:04:32.62,0:04:37.38,Default,,0000,0000,0000,,{\an8}Episode 6:\NI Personally Would Prefer\Na Love Comedy Ending
+Dialogue: 0,0:04:52.89,0:05:00.27,Default,,0000,0000,0000,,{\an7}I'M HERE TO PLAY
+Dialogue: 0,0:05:11.41,0:05:15.16,Default,,0000,0000,0000,,{\an9}LIKE THIS
+Dialogue: 0,0:05:12.79,0:05:15.16,Default,,0000,0000,0000,,{\an7}LIKE AN EEL
+Dialogue: 0,0:05:23.71,0:05:25.34,Default,,0000,0000,0000,,{\an7}HMMM\NLET'S SEE
+Dialogue: 0,0:05:45.40,0:05:46.15,Default,,0000,0000,0000,,{\an8}HAUGHTY
+Dialogue: 0,0:05:54.41,0:05:58.17,Default,,0000,0000,0000,,{\an9}YOU LOVE CELEBRITIES
+Dialogue: 0,0:05:56.16,0:05:58.17,Default,,0000,0000,0000,,{\an7}YOU LOVE NEW PRODUCTS
+Dialogue: 0,0:06:03.21,0:06:04.17,Default,,0000,0000,0000,,{\an8}FAST
+Dialogue: 0,0:07:43.23,0:07:47.36,Default,,0000,0000,0000,,{\an8}TONKOTSU
+Dialogue: 0,0:08:14.89,0:08:20.02,Default,,0000,0000,0000,,{\an4}I'M NOT A CHILD
+Dialogue: 0,0:08:38.66,0:08:41.16,Default,,0000,0000,0000,,{\an6}Friend request?\NSure.
+Dialogue: 0,0:08:43.91,0:08:48.54,Default,,0000,0000,0000,,{\an8}ALWAYS TURNING ME DOWN\NWHEN I ASK HIM
+Dialogue: 0,0:09:03.56,0:09:08.31,Default,,0000,0000,0000,,{\an8}HEY, I LEVELED UP AGAIN
+Dialogue: 0,0:09:16.82,0:09:19.53,Default,,0000,0000,0000,,{\an8}SYSTEM: YAMADA IS ONLINE.
+Dialogue: 0,0:09:41.89,0:09:43.89,Default,,0000,0000,0000,,{\an8}Yamada > Isn't that\Nthe wrong type of upgrade material?
+Dialogue: 0,0:09:47.65,0:09:57.40,DefaultRaise,,0000,0000,0000,,{\an1}INT: MAGIC POWER-UP
+Dialogue: 0,0:09:54.78,0:09:57.40,DefaultRaise,,0000,0000,0000,,{\an3}VIT: VITALITY POWER-UP
+Dialogue: 0,0:09:57.40,0:10:04.79,Default,,0000,0000,0000,,{\an8}ONLY A SINGLE GEM\NFOR 999 SHARDS...
+Dialogue: 0,0:10:22.51,0:10:27.02,Default,,0000,0000,0000,,{\an8}Akane > I already remembered\Nthe location where they drop,\Nso I'm going to go hunt again\Nand collect them.
+Dialogue: 0,0:11:43.72,0:11:47.22,Default,,0000,0000,0000,,{\an8}EXPLODED?
+Dialogue: 0,0:11:55.11,0:11:58.11,Default,,0000,0000,0000,,{\an4}SPEAKING WITHOUT\NMAKING EYE CONTACT\NDUE TO ONGOING TENSION
+Dialogue: 0,0:11:58.15,0:12:00.36,Default,,0000,0000,0000,,{\an8}HMMM...
+Dialogue: 0,0:12:46.03,0:12:48.53,Default,,0000,0000,0000,,{\an8}EITA SASAKI
+Dialogue: 0,0:12:53.54,0:12:57.04,Default,,0000,0000,0000,,{\an9}IGNORING
+Dialogue: 0,0:13:02.55,0:13:06.43,Default,,0000,0000,0000,,{\an8}EITA SASAKI
+Dialogue: 0,0:13:55.48,0:13:59.69,Default,,0000,0000,0000,,{\an8}FRIENDS...
+Dialogue: 0,0:14:52.91,0:14:59.42,Default,,0000,0000,0000,,{\an8}GOD...
+Dialogue: 0,0:14:59.46,0:15:04.42,Default,,0000,0000,0000,,{\an8}JESUS...
+Dialogue: 0,0:15:04.42,0:15:07.42,Default,,0000,0000,0000,,{\an8}OUT OF ORDER
+Dialogue: 0,0:15:34.74,0:15:38.20,Default,,0000,0000,0000,,{\an6}THANKS, RUNA
+Dialogue: 0,0:16:08.19,0:16:10.19,Default,,0000,0000,0000,,{\an6}WHAT I\NEXPECTED
+Dialogue: 0,0:16:08.19,0:16:10.19,Default,,0000,0000,0000,,{\an8}I'M NOT\NHUNGRY
+Dialogue: 0,0:16:29.09,0:16:32.09,Default,,0000,0000,0000,,{\an7}CURRY?
+Dialogue: 0,0:16:45.02,0:16:58.37,Default,,0000,0000,0000,,{\an6}RURIHIME
+Dialogue: 0,0:16:46.48,0:16:58.37,Default,,0000,0000,0000,,{\an8}A STRANGER YELLED\NAT ME IN THE\NDUNGEON AGAIN...
+Dialogue: 0,0:16:49.86,0:16:58.37,Default,,0000,0000,0000,,{\an1}I'M AGAINST\NBULLYING\NNEWBIES!
+Dialogue: 0,0:17:23.77,0:17:25.02,Default,,0000,0000,0000,,{\an7}ADAPTER?
+Dialogue: 0,0:17:31.69,0:17:35.15,Default,,0000,0000,0000,,{\an8}YOU HAVE A MESSAGE FROM RUNA
+Dialogue: 0,0:17:37.03,0:17:38.78,Default,,0000,0000,0000,,{\an7}They look cute together
+Dialogue: 0,0:17:38.78,0:17:41.79,Default,,0000,0000,0000,,{\an8}ENJOY ENERGY
+Dialogue: 0,0:17:44.54,0:17:47.92,Default,,0000,0000,0000,,{\an7}They're starting to have a moment,\Nbut there's still some distance
+Dialogue: 0,0:17:46.04,0:17:47.92,Default,,0000,0000,0000,,{\an4}Do what you can\Nto help then grow closer
+Dialogue: 0,0:17:50.67,0:17:55.17,Default,,0000,0000,0000,,{\an8}Help?
+Dialogue: 0,0:17:52.67,0:17:55.17,Default,,0000,0000,0000,,{\an1}I personally would prefer\Na love comedy ending
+Dialogue: 0,0:17:59.93,0:18:04.43,Default,,0000,0000,0000,,{\an6\pos(624,221)}RUNNING INTO\N EACH OTHER\NIN THE BATH
+Dialogue: 0,0:18:00.18,0:18:04.43,Default,,0000,0000,0000,,{\an9}OH, NO!
+Dialogue: 0,0:18:00.43,0:18:04.43,Default,,0000,0000,0000,,{\an5}LUCKY PERV
+Dialogue: 0,0:18:00.43,0:18:04.43,Default,,0000,0000,0000,,{\an8}OH, NO!
+Dialogue: 0,0:18:00.93,0:18:04.43,Default,,0000,0000,0000,,{\an4\pos(19,142)}RUNNING LATE\NWITH BREAD\NIN MY MOUTH
+Dialogue: 0,0:18:00.93,0:18:04.43,Default,,0000,0000,0000,,{\an1}OH, NO!
+Dialogue: 0,0:18:43.47,0:18:45.72,Default,,0000,0000,0000,,{\an4\pos(20,206)}RUNNING INTO\N EACH OTHER\NIN THE BATH
+Dialogue: 0,0:18:43.56,0:18:45.72,Default,,0000,0000,0000,,{\an7}OH, NO!
+Dialogue: 0,0:19:18.72,0:19:25.31,Default,,0000,0000,0000,,{\an3}BAFFLED BY THE SUDDEN\NTURN OF EVENTS
+Dialogue: 0,0:19:20.18,0:19:25.31,Default,,0000,0000,0000,,{\an8\pos(188,16)}SHE MADE HER EAT IT,\NBUT IS EATING TOAST\NWHILE RUNNING LATE\NREALLY A LOVE COMEDY?\NBAFFLED BY NOT KNOWING\NIF IT'S A LOVE COMEDY
+Dialogue: 0,0:23:05.23,0:23:06.99,Default,,0000,0000,0000,,{\an8}AKANE
+Dialogue: 0,0:23:08.49,0:23:10.99,Default,,0000,0000,0000,,{\an7}TYPE: THIN
+Dialogue: 0,0:23:08.99,0:23:10.99,Default,,0000,0000,0000,,{\an9}AMOUNT: NOT TOO MUCH
+Dialogue: 0,0:23:14.24,0:23:14.99,Default,,0000,0000,0000,,{\an8}RUNA
+Dialogue: 0,0:23:17.50,0:23:19.87,Default,,0000,0000,0000,,{\an9}AMOUNT: A LOT
+Dialogue: 0,0:23:17.75,0:23:19.87,Default,,0000,0000,0000,,{\an8}TYPE: THICK
+Dialogue: 0,0:23:19.87,0:23:25.25,Default,,0000,0000,0000,,{\an9}MY ARMS ARE TIRED
+Dialogue: 0,0:23:22.25,0:23:25.26,Default,,0000,0000,0000,,{\an7}I CAN'T DO THIS ANYMORE
+
+
+ 
